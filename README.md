@@ -12,7 +12,7 @@ I'm a B.Tech graduate and Data Analyst Intern (AiVariant, Jul–Oct 2026). I enj
 - **SQL (MySQL):** Joins, subqueries, aggregations, data validation
 - **Power BI:** DAX, data modeling, interactive dashboards
 - **Tableau:** Data visualization, calculated fields, dashboards
-- **Python:** Fundamentals
+- **Python and R:** Fundamentals (data frames, basic plots)
 
 ### 📊 Projects
 
@@ -35,6 +35,11 @@ I'm a B.Tech graduate and Data Analyst Intern (AiVariant, Jul–Oct 2026). I enj
 - Built an interactive Tableau dashboard on Superstore sales data.
 - Explored sales, profit margin, return rate, segments, regions and top products.
 
+**5. [Weather vs Music Mood Analysis](https://github.com/komal-joshi-data/weather-music-analysis)**
+- Joined daily weather for 7 cities with Spotify Top 200 song mood (valence, energy) across about 2,400 city-days, using Python, Excel, R and Power BI.
+- Tested whether rain or temperature change what a city listens to, and built an interactive Power BI dashboard.
+- Finding: rain has no detectable effect on song mood, while weekends are slightly happier (about +0.006 valence) in all 7 cities. The README covers the limits, including that only about 65% of songs matched.
+
 ### 🎓 Education
 
 **B.Tech – Electronics and Communication Engineering**  
@@ -49,7 +54,7 @@ Kakatiya Institute of Technology and Science, Warangal
 ### 🌱 Currently Learning
 
 - Advanced SQL (CTEs and window functions)
-- Business Intelligence
+- Python and R for data analysis
 
 ### 🔗 Connect With Me
 
